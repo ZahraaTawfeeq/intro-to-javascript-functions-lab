@@ -44,9 +44,9 @@ console.log('Exercise 5 Result:', greetUser("Sam", "morning"));
 
 // EXERCISE 6
 function maxOfThree(num1, num2, num3) {
-    if (num1 >= num2) { return num1 }
-    else if (num2 >= num3) { return num2 }
-    else if (num3 >= num1) { return num3 }
+    if (num1 >= num2 && num1 >= num3) { return num1 }
+    else if (num2 >= num3 && num2 >= num1) { return num2 }
+    else if (num3 >= num1 && num3 >= num2) { return num3 }
     else { return 'ERROR' }
 }
 console.log('Exercise 6 Result:', maxOfThree(5, 10, 8));
@@ -61,11 +61,11 @@ console.log('Exercise 7 Result:', calculateTip(50, 20))
 // EXERCISE 8
 function convertTemperature(temp, scale) {
     if (scale === 'C') {
-        let degree = (temp - 32) * 5 / 9
+        let degree = (temp * 1.8) + 32
         return degree
     }
     else if (scale === 'F') {
-        let degree = (temp * 1.8) + 32
+        let degree = (temp - 32) * 5 / 9
         return degree
     } else { return 'ERROR' }
 
